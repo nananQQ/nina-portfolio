@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "profile": {
+    "name": "Nina（齐楠）",
+    "title": "Nina’s Wonderland",
+    "subtitle": "BUILD · AUTOMATE · EXPLORE",
+    "intro": "嗨，我是 Nina（齐楠）。在艺赛旗，我把银行运营和招聘流程做成可以上线的自动化，从需求、开发、测试一路跟到交付。工作之外，我也用 Python、AI 和 Web 做研究、做游戏。欢迎来看看这些项目是怎么做出来的。",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/nananQQ"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "id": "work-projects",
+      "name": "工作项目",
+      "short": "工作项目",
+      "english": "WORK PROJECTS",
+      "kind": "projects",
+      "description": "从银行运营与招聘自动化，到旅游资源管理和前端开发，记录我的工作项目与实习经历。",
+      "items": [
+        {
+          "id": "i-search",
+          "label": "艺赛旗 i-Search",
+          "title": "艺赛旗 i-Search｜RPA 开发与项目交付",
+          "kicker": "2025 年 11 月至今 · 实习转正式（2026 年 6 月）",
+          "summary": "在银行运营场景交付 15 项 RPA 项目。从梳理需求和开发流程，到系统集成测试（SIT）、用户验收测试（UAT）、上线及运维，我都参与交付，也负责客户培训。项目涵盖债券发行、跨渠道支付与报表，并将多模态文档处理用于校招自动化。",
+          "metrics": [
+            {
+              "value": "15 项",
+              "label": "银行 RPA 项目交付"
+            },
+            {
+              "value": "150+",
+              "label": "系统集成测试（SIT）用例"
+            },
+            {
+              "value": "60%",
+              "label": "跨渠道支付与报表处理用时缩短"
+            }
+          ],
+          "projects": [
+            {
+              "id": "ai-documents-recruitment",
+              "title": "AI 文档处理与校招自动化",
+              "kicker": "艺赛旗 · 多模态 AI · 流程自动化",
+              "summary": "共同开发 VLM 与 LLM 驱动的文档处理平台，并搭建校招自动化流程。",
+              "metrics": [
+                {
+                  "value": "约 78%",
+                  "label": "单份表单处理时间缩短"
+                },
+                {
+                  "value": "1.3 FTE",
+                  "label": "校招流程节省的等效人工工作量"
+                }
+              ],
+              "chapters": [
+                {
+                  "title": "问题",
+                  "text": "校招材料要从邮件收集，逐份识别字段，再汇总和归档。人工处理一份表单约需 15 分钟。"
+                },
+                {
+                  "title": "我的工作",
+                  "text": "我共同开发集成视觉语言模型与大语言模型的 AI 平台，用于 OCR 和表单字段自动填充。我还搭建了校招流程，把邮件收取、申请材料处理、数据汇总和归档串联起来。"
+                },
+                {
+                  "title": "结果",
+                  "text": "单份表单耗时降到约 200 秒，缩短约 78%。校招自动化减少了相当于 1.3 个全职岗位的人工工作量。"
+                }
+              ]
+            },
+            {
+              "id": "bond-entry-issuance",
+              "title": "债券录入与发行机器人",
+              "kicker": "RPA · 端到端自动化 · 结果核验",
+              "summary": "设计债券录入与发行机器人，将系统登录、表单填报和结果核验连成一条自动化流程。",
+              "metrics": [
+                {
+                  "value": "约 1.7 FTE",
+                  "label": "节省的等效人工工作量"
+                }
+              ],
+              "chapters": [
+                {
+                  "title": "流程设计",
+                  "text": "把原有的跨步骤操作拆成登录、信息录入和结果核验，设计机器人按业务顺序执行。"
+                },
+                {
+                  "title": "结果",
+                  "text": "流程节省了相当于约 1.7 个全职岗位的人工工作量。"
+                }
+              ]
+            },
+            {
+              "id": "cross-environment-reporting",
+              "title": "跨环境银行报表自动化",
+              "kicker": "RPA · 文件传输 · 上线支持",
+              "summary": "串联两个独立运行环境之间的报表下载、打包、传输校验和归档。",
+              "chapters": [
+                {
+                  "title": "流程",
+                  "text": "在各运营环境查询和下载报表，并按日期、机构和批次整理。传输后还需要核对目标文件是否完整。"
+                },
+                {
+                  "title": "我的工作",
+                  "text": "负责相关开发与联调，核对机构、日期、批次和文件完整性，并参与业务演示、培训和上线支持。"
+                }
+              ]
+            },
+            {
+              "id": "payment-data-automation",
+              "title": "支付数据自动化",
+              "kicker": "Python · Excel · 金融流程",
+              "summary": "按币种和清算平台分类付款数据，生成对应的 Excel 文件并更新清单。",
+              "chapters": [
+                {
+                  "title": "模板与校验",
+                  "text": "我负责模板填报与输出核对，生成付款文件时保留模板公式。"
+                },
+                {
+                  "title": "业务复核",
+                  "text": "为重复处理增加防重检查，方便业务核对输出并在必要时重跑。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jiangxi-quality-standards",
+          "label": "江西省质量和标准化研究院",
+          "title": "江西省质量和标准化研究院｜编码中心实习",
+          "kicker": "2024 年 12 月 – 2025 年 3 月",
+          "summary": "参与开发基于 GS1 的旅游资源管理系统核心模块，覆盖资源编码、分类和分级权限。审核并规范省内各市县的地理标志产品申报材料，并协助完成合同与档案工作。",
+          "chapters": [
+            {
+              "title": "GS1 旅游资源管理",
+              "text": "我参与梳理资源分类与编码规则，开发编码、分类和分级权限等核心模块。系统升级后，档案检索效率提升 30%。"
+            },
+            {
+              "title": "地理标志申报与日常支持",
+              "text": "审核并规范江西各市县提交的 200 余份地理标志产品申报材料，协助拟定合同、维护档案和跟进会议事项。"
+            }
+          ],
+          "metrics": [
+            {
+              "value": "30%",
+              "label": "系统升级后档案检索效率提升"
+            },
+            {
+              "value": "200+ 份",
+              "label": "审核并规范的地理标志产品申报材料"
+            }
+          ]
+        },
+        {
+          "id": "zte-software",
+          "label": "中兴软件（南昌）",
+          "title": "ZTE Software Technology (Nanchang)｜前端开发实习",
+          "kicker": "2023 年 7–8 月",
+          "summary": "参与开发党员服务平台，让用户能线上浏览信息并登记。我还用 Vue 开发新闻与活动门户，用 uni-app 制作适配移动端的小程序首页和交互功能。",
+          "chapters": [
+            {
+              "title": "党员服务平台",
+              "text": "参与开发包含 10 余个模块的平台，提供信息浏览与登记功能。项目使人工登记和档案管理工作量减少 20%。"
+            },
+            {
+              "title": "门户与小程序",
+              "text": "我用 JavaScript 和 Vue 开发新闻与活动门户，并用 uni-app 搭建小程序首页，完成响应式布局和交互功能，改善页面加载和移动端体验。"
+            }
+          ],
+          "metrics": [
+            {
+              "value": "10+ 个",
+              "label": "党员服务平台的信息模块"
+            },
+            {
+              "value": "20%",
+              "label": "项目减少的人工登记与档案管理工作量"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "creative",
+      "name": "内容创作",
+      "short": "内容创作",
+      "english": "CREATIVE WORK",
+      "kind": "gallery",
+      "description": "聊天里发得出去的小表情，和一间可以进去试营业的地牢酒馆。",
+      "items": [
+        {
+          "title": "《炉火之下》· 地牢酒馆",
+          "kicker": "游戏设计 · 像素风 · 经营模拟",
+          "summary": "你是地牢酒馆的掌柜，要给哥布林和史莱姆煮汤、酿酒、烤肉，还得趁客人等不及之前上菜。白天备货，夜里开门，打烊后还能招募伙伴。",
+          "image": "/assets/module-2-item-1.png",
+          "alt": "酒馆实机截图，炉灶、酿酒桶和客桌在同一间大厅里",
+          "url": "https://luhuozhixia-tavern-playtest.ruriik0u0.chatgpt.site/",
+          "linkLabel": "进酒馆试玩"
+        },
+        {
+          "title": "微信表情创作",
+          "kicker": "角色插画 · 表情设计 · 微信",
+          "summary": "《蓝巾饭团记》是会挥手、点赞和笑到打滚的蓝围巾小饭团。\n《工位一根线》让黑白线条小人替我说「收到」「开会中」「马上改」「等我一下」。\n《钻头宝宝和PP①》用柔和的粉色和蓝色画两位小伙伴的相处片段。",
+          "metrics": [
+            {
+              "value": "3 套",
+              "label": "微信表情"
+            },
+            {
+              "value": "24 张",
+              "label": "每套 8 张"
+            }
+          ],
+          "image": "/assets/module-2-item-2.jpg",
+          "alt": "三套微信表情在微信中的预览"
+        }
+      ]
+    },
+    {
+      "id": "applications",
+      "name": "应用开发",
+      "short": "应用开发",
+      "english": "APP DEVELOPMENT",
+      "kind": "projects",
+      "description": "从使用场景出发，把需求做成可以演示和交付的应用。",
+      "timeline": [
+        {
+          "period": "2025 年 8 月 – 2026 年 6 月",
+          "title": "香港城市大学｜计算机科学硕士",
+          "text": "City University of Hong Kong"
+        },
+        {
+          "period": "2021 年 9 月 – 2025 年 7 月",
+          "title": "南昌大学｜软件工程本科",
+          "text": "Nanchang University"
+        },
+        {
+          "period": "常用工具",
+          "title": "开发、数据与自动化",
+          "text": "Python、Java、Django、SQL、Vue、React、uni-app、RPA、Excel VBA、Git。"
+        }
+      ],
+      "items": [
+        {
+          "title": "AIoT 智能照护",
+          "kicker": "AIoT · 智能照护 · 团队协作",
+          "summary": "带领 14 人团队交付面向长者的智能照护设备平台。",
+          "chapters": [
+            {
+              "title": "应用范围",
+              "text": "平台覆盖设备管理、健康数据监测与长者服务。"
+            },
+            {
+              "title": "我的工作",
+              "text": "带领团队推进平台开发，协调设备与应用功能，并按期完成项目交付。"
+            }
+          ]
+        },
+        {
+          "title": "SmartMeeting 智能会议助手",
+          "kicker": "香港城市大学 · 硕士课程项目 · NLP 与前端",
+          "summary": "我参与开发会议结果页，加入转写检索、翻译切换和摘要展示，让用户能在会后快速定位原话、回顾要点。",
+          "chapters": [
+            {
+              "title": "应用范围",
+              "text": "团队将语音转写、语言处理及摘要输出接入会议记录阅读页面。"
+            },
+            {
+              "title": "我的工作",
+              "text": "参与会议结果页开发，负责的工作涉及转写内容检索、翻译切换和摘要展示，也参与翻译与摘要处理链路的集成。"
+            }
+          ]
+        },
+        {
+          "title": "MTR 客流与网络压力模拟",
+          "kicker": "香港城市大学 · 硕士课程项目 · Python 数据分析",
+          "summary": "我用站点周边的兴趣点特征把港铁站点分成四类，并用 Streamlit 和 Pydeck 搭建交互看板，展示不同时段的线路压力和潜在拥塞点。",
+          "image": "/assets/mtr-station-clusters.webp",
+          "alt": "港铁站点周边 POI 与站点聚类分布图",
+          "url": "https://github.com/Verginius/CS5483_Team-Project_MTR-Stress-Flow-Simulation",
+          "chapters": [
+            {
+              "title": "站点特征",
+              "text": "处理站点周边 POI，使用 K-Means 将站点分为四类并绘制分布图。"
+            },
+            {
+              "title": "看板与验证",
+              "text": "用 Streamlit 和 Pydeck 做交互看板，呈现时间变化、线路压力和瓶颈排行；通过消融实验比较加入 POI 特征前后的模型表现。"
+            }
+          ]
+        },
+        {
+          "title": "链上治理风险模拟",
+          "kicker": "DAO 治理 · 课程团队研究 · 安全分析",
+          "summary": "通过课程模拟对比链上治理机制的风险和加固方案。",
+          "chapters": [
+            {
+              "title": "研究范围",
+              "text": "团队结合模拟和可视化评估不同治理机制，比较常见治理风险和防御措施。"
+            },
+            {
+              "title": "我的工作",
+              "text": "参与基线资料整理、经济风险建模和防御阈值评估，整理风险分析报告与防御规则资料。"
+            }
+          ]
+        },
+        {
+          "title": "DevTeamFlow 项目管理软件",
+          "kicker": "香港城市大学 · 硕士课程项目 · Django 与需求分析",
+          "summary": "我为项目经理、开发人员等五类用户编写用户故事，把任务跟踪、权限和进度等需求整理成团队可以实现的功能场景。",
+          "url": "https://github.com/wjy-2003/project-management-software",
+          "chapters": [
+            {
+              "title": "应用范围",
+              "text": "系统围绕软件团队协作，覆盖项目管理、任务跟踪、成员权限和进度视图。"
+            },
+            {
+              "title": "我的工作",
+              "text": "梳理项目经理、团队负责人、业务分析师、项目组合经理和开发人员五类用户故事，将权限、进度和追溯需求写成可供团队实现的场景。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究探索",
+      "short": "研究探索",
+      "english": "RESEARCH",
+      "kind": "research",
+      "description": "从一个问题出发，做数据、写系统，再用操作界面把研究结果讲清楚。",
+      "items": [
+        {
+          "title": "NANO 纳米抗体结构数据库",
+          "kicker": "毕业设计 · 项目负责人",
+          "summary": "给定一个抗原结构，如何在已有数据库里找到相关记录？我带队开发了 NANO，用一个网页整合属性筛选、序列检索和结构查询。",
+          "metrics": [
+            {
+              "value": "2,163 条",
+              "label": "标准化纳米抗体记录"
+            },
+            {
+              "value": "国家级一等奖",
+              "label": "项目获奖"
+            }
+          ],
+          "image": "/assets/module-4-item-1.png",
+          "alt": "NANO 系统首页",
+          "chapters": [
+            {
+              "title": "系统与数据",
+              "text": "我用 Django 搭建后端和检索服务，用 MySQL 管理标准化记录。用户从首页进入数据浏览、条件筛选与检索。",
+              "photos": [
+                {
+                  "image": "/assets/nano-system-architecture.png",
+                  "alt": "系统架构，连接 MySQL、分析服务和前端检索"
+                }
+              ]
+            },
+            {
+              "title": "搜索方式",
+              "text": "系统支持按物种、亲和力与序列长度筛选。我将 TM-align 接入网页搜索流程，用户也能按结构查询数据库中的相关记录。",
+              "photos": [
+                {
+                  "image": "/assets/nano-advanced-search.png",
+                  "alt": "高级搜索页面"
+                },
+                {
+                  "image": "/assets/nano-antigen-structure-search.png",
+                  "alt": "抗原结构搜索入口"
+                }
+              ]
+            },
+            {
+              "title": "查看查询结果",
+              "text": "匹配记录以表格展示，可从每条结果进入详情、三维视图或数据来源。",
+              "photos": [
+                {
+                  "image": "/assets/nano-search-results.png",
+                  "alt": "NANO 查询结果列表及详情、三维视图和数据来源入口"
+                }
+              ]
+            }
+          ],
+          "sourceNote": "图片来自毕业设计，展示当时的数据库页面。"
+        }
+      ]
+    }
+  ]
+}

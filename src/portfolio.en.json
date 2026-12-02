@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "profile": {
+    "name": "Nina Qi",
+    "title": "Nina’s Wonderland",
+    "subtitle": "BUILD · AUTOMATE · EXPLORE",
+    "intro": "Hi, I’m Nina Qi. At i-Search, I build automation for banking and recruitment, taking workflows from requirements and testing through deployment. Outside work, I use Python, AI, and the web to build research tools and games. Look around to see what I built and how I did it.",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/nananQQ"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "id": "work-projects",
+      "name": "Work Projects",
+      "short": "Work",
+      "english": "WORK PROJECTS",
+      "kind": "projects",
+      "description": "My work and internships span banking and recruitment automation, tourism resource management, and front-end development.",
+      "items": [
+        {
+          "id": "i-search",
+          "label": "i-Search",
+          "title": "i-Search · RPA Development and Delivery",
+          "kicker": "November 2025–Present · Intern to full-time in June 2026",
+          "summary": "I delivered 15 RPA projects for a bank, covering requirements, development, system integration testing (SIT), user acceptance testing (UAT), deployment, post-launch support, and client training. My work spans bond issuance, payment and reporting automation across channels, and the use of multimodal document processing in campus recruitment.",
+          "metrics": [
+            {
+              "value": "15",
+              "label": "Banking RPA projects delivered"
+            },
+            {
+              "value": "150+",
+              "label": "System integration test cases"
+            },
+            {
+              "value": "60%",
+              "label": "Reduction in processing time across payment and reporting workflows"
+            }
+          ],
+          "projects": [
+            {
+              "id": "ai-documents-recruitment",
+              "title": "AI Document Processing and Campus Recruitment",
+              "kicker": "i-Search · Multimodal AI · Workflow automation",
+              "summary": "I co-developed a document platform powered by vision-language and large language models, and built an automated campus recruitment workflow.",
+              "metrics": [
+                {
+                  "value": "About 78%",
+                  "label": "Reduction in processing time per form"
+                },
+                {
+                  "value": "1.3 FTE",
+                  "label": "Equivalent manual effort saved in recruitment"
+                }
+              ],
+              "chapters": [
+                {
+                  "title": "The problem",
+                  "text": "Recruitment materials arrived by email. Staff had to extract fields from each application, consolidate the information, and archive the records. One form took about 15 minutes to process by hand."
+                },
+                {
+                  "title": "My contribution",
+                  "text": "I co-developed an AI platform that uses vision-language and large language models for OCR and automatic form filling. I also built the workflow for email intake, application processing, data consolidation, and archiving."
+                },
+                {
+                  "title": "The result",
+                  "text": "Processing time per form fell to about 200 seconds, a reduction of roughly 78%. The recruitment workflow saved the equivalent of 1.3 full-time roles in manual effort."
+                }
+              ]
+            },
+            {
+              "id": "bond-entry-issuance",
+              "title": "Bond Entry and Issuance Automation",
+              "kicker": "RPA · End-to-end automation · Results verification",
+              "summary": "I designed a bot to sign in, complete bond entry and issuance forms, and verify the results.",
+              "metrics": [
+                {
+                  "value": "About 1.7 FTE",
+                  "label": "Equivalent manual effort saved"
+                }
+              ],
+              "chapters": [
+                {
+                  "title": "Workflow design",
+                  "text": "I broke the existing process into sign-in, data entry, and results verification, then designed a bot to follow that sequence."
+                },
+                {
+                  "title": "The result",
+                  "text": "The workflow saved the equivalent of about 1.7 full-time roles in manual effort."
+                }
+              ]
+            },
+            {
+              "id": "cross-environment-reporting",
+              "title": "Cross-Environment Banking Reporting",
+              "kicker": "RPA · File transfer · Deployment support",
+              "summary": "I helped connect report downloads, packaging, transfer checks, and archiving across two operating environments.",
+              "chapters": [
+                {
+                  "title": "The workflow",
+                  "text": "Staff retrieved reports from each environment and organized them by date, reporting entity, and batch. The receiving environment also needed to verify that the transferred files were complete."
+                },
+                {
+                  "title": "My contribution",
+                  "text": "I developed and tested checks for reporting entity, date, batch, and file completeness. I also supported demonstrations, training, and rollout."
+                }
+              ]
+            },
+            {
+              "id": "payment-data-automation",
+              "title": "Payment Data Automation",
+              "kicker": "Python · Excel · Financial operations",
+              "summary": "The workflow classifies payment data by currency and clearing platform, generates the corresponding Excel files, and updates the payment list.",
+              "chapters": [
+                {
+                  "title": "Templates and checks",
+                  "text": "I worked on populating the spreadsheets and checking the output while preserving formulas in the payment file templates."
+                },
+                {
+                  "title": "Review and reruns",
+                  "text": "I added duplicate checks so the team could review the output and rerun a batch when necessary."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jiangxi-quality-standards",
+          "label": "Jiangxi Institute",
+          "title": "Jiangxi Institute of Quality and Standardization · Coding Center Intern",
+          "kicker": "December 2024–March 2025",
+          "summary": "I helped build the core modules of a GS1-based tourism resource management system, including resource coding, classification, and tiered permissions. I also reviewed geographical indication applications from across Jiangxi and supported contract drafting and records management.",
+          "chapters": [
+            {
+              "title": "GS1 tourism resource management",
+              "text": "I helped define the classification and coding rules and built core modules for resource coding, classification, and tiered access. The system upgrade improved records retrieval efficiency by 30%."
+            },
+            {
+              "title": "GI applications and daily operations",
+              "text": "I reviewed and standardized more than 200 geographical indication product application documents from cities and counties across Jiangxi. I also helped draft contracts, maintain records, and follow up on meeting actions."
+            }
+          ],
+          "metrics": [
+            {
+              "value": "30%",
+              "label": "Improvement in records retrieval efficiency after the upgrade"
+            },
+            {
+              "value": "200+",
+              "label": "Geographical indication application documents reviewed and standardized"
+            }
+          ]
+        },
+        {
+          "id": "zte-software",
+          "label": "ZTE Software",
+          "title": "ZTE Software Technology (Nanchang) · Front-End Development Intern",
+          "kicker": "July–August 2023",
+          "summary": "I helped build a Party-member service platform for browsing information and registering online. I also developed a Vue news and events portal and built a mobile-friendly uni-app homepage with interactive features.",
+          "chapters": [
+            {
+              "title": "Party-member service platform",
+              "text": "I helped develop a platform with more than ten modules for browsing information and registering online. The project reduced manual registration and records management work by 20%."
+            },
+            {
+              "title": "Portal and mini-program",
+              "text": "I used JavaScript and Vue to build the news and events portal, then used uni-app to build a responsive mini-program homepage with interactive features, improving page loading and mobile usability."
+            }
+          ],
+          "metrics": [
+            {
+              "value": "10+",
+              "label": "Information modules in the Party-member service platform"
+            },
+            {
+              "value": "20%",
+              "label": "Project reduction in manual registration and records management work"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "creative",
+      "name": "Creative Work",
+      "short": "Creative",
+      "english": "CREATIVE WORK",
+      "kind": "gallery",
+      "description": "Stickers for your group chat and a dungeon tavern you can play.",
+      "items": [
+        {
+          "title": "炉火之下 · Dungeon Tavern",
+          "kicker": "Game design · Pixel art · Management sim",
+          "summary": "You run a tavern underground. Cook soup, brew ale, and grill meat for goblins and slimes before your guests lose patience. Stock up by day, open at night, and recruit helpers after closing.",
+          "image": "/assets/module-2-item-1.png",
+          "alt": "The tavern’s stove, brewing barrel, and dining tables",
+          "url": "https://luhuozhixia-tavern-playtest.ruriik0u0.chatgpt.site/",
+          "linkLabel": "Play the tavern demo"
+        },
+        {
+          "title": "WeChat Stickers",
+          "kicker": "Character illustration · Sticker design · WeChat",
+          "summary": "Blue Scarf Rice Ball (蓝巾饭团记) features a little rice ball that waves, gives a thumbs-up, and rolls with laughter.\nOffice Stick Figures (工位一根线) acts out messages like “Got it,” “In a meeting,” “I’ll fix it now,” and “Give me a sec.”\nDrill Baby & PP, Vol. 1 (钻头宝宝和PP①) shows two little friends in soft pink and blue.",
+          "metrics": [
+            {
+              "value": "3 packs",
+              "label": "WeChat stickers"
+            },
+            {
+              "value": "24 stickers",
+              "label": "8 in each pack"
+            }
+          ],
+          "image": "/assets/module-2-item-2.jpg",
+          "alt": "All three sticker packs as they appear in WeChat"
+        }
+      ]
+    },
+    {
+      "id": "applications",
+      "name": "App Development",
+      "short": "Apps",
+      "english": "APP DEVELOPMENT",
+      "kind": "projects",
+      "description": "I start with how people will use an application, then turn those needs into something they can try.",
+      "timeline": [
+        {
+          "period": "August 2025–June 2026",
+          "title": "City University of Hong Kong · Master of Computer Science",
+          "text": "City University of Hong Kong"
+        },
+        {
+          "period": "September 2021–July 2025",
+          "title": "Nanchang University · Bachelor of Software Engineering",
+          "text": "Nanchang University"
+        },
+        {
+          "period": "Tools",
+          "title": "Development, data, and automation",
+          "text": "Python, Java, Django, SQL, Vue, React, uni-app, RPA, Excel VBA, and Git."
+        }
+      ],
+      "items": [
+        {
+          "title": "AIoT for Elder Care",
+          "kicker": "AIoT · Elder care · Team leadership",
+          "summary": "I led a 14-member team that delivered a smart care device platform for older adults.",
+          "chapters": [
+            {
+              "title": "The platform",
+              "text": "The platform covered device management, health data monitoring, and services for older adults."
+            },
+            {
+              "title": "My contribution",
+              "text": "I led the team, coordinated device and application features, and delivered the project on schedule."
+            }
+          ]
+        },
+        {
+          "title": "SmartMeeting",
+          "kicker": "City University of Hong Kong · MSc Coursework · NLP and Front-End Development",
+          "summary": "I helped build the meeting results page with transcript search, translation switching, and summaries, so users could find what was said and review key points after a meeting.",
+          "chapters": [
+            {
+              "title": "The application",
+              "text": "Our team connected speech transcription, language processing, and summarization to a meeting results page."
+            },
+            {
+              "title": "My contribution",
+              "text": "I helped build the results interface, including transcript search, translation switching, and the summary view. I also helped integrate translation and summarization."
+            }
+          ]
+        },
+        {
+          "title": "MTR Ridership and Network Stress Simulation",
+          "kicker": "City University of Hong Kong · MSc Coursework · Python Data Analysis",
+          "summary": "I grouped MTR stations into four clusters using nearby points of interest, then built a Streamlit and Pydeck dashboard to show how line stress and congestion hotspots varied throughout the day.",
+          "image": "/assets/mtr-station-clusters.webp",
+          "alt": "Hong Kong MTR station clusters and nearby points of interest",
+          "url": "https://github.com/Verginius/CS5483_Team-Project_MTR-Stress-Flow-Simulation",
+          "chapters": [
+            {
+              "title": "Station features",
+              "text": "I prepared features from points of interest around each station, used K-means to group stations into four clusters, and mapped their distribution."
+            },
+            {
+              "title": "Dashboard and evaluation",
+              "text": "I built an interactive Streamlit and Pydeck dashboard that showed changes over time, line stress, and potential bottlenecks. I contributed to ablation experiments comparing the model with and without points-of-interest features."
+            }
+          ]
+        },
+        {
+          "title": "DAO Governance Risk Simulation",
+          "kicker": "DAO governance · Team course research · Risk analysis",
+          "summary": "We compared the risks of on-chain governance mechanisms and assessed potential defenses in a course simulation.",
+          "chapters": [
+            {
+              "title": "Research scope",
+              "text": "The team used simulation and visualization to compare governance mechanisms, common risks, and defensive measures."
+            },
+            {
+              "title": "My contribution",
+              "text": "I contributed baseline research, economic risk modeling, and evaluation of defensive thresholds. I also helped assemble the risk report and documentation for defensive rules."
+            }
+          ]
+        },
+        {
+          "title": "DevTeamFlow",
+          "kicker": "City University of Hong Kong · MSc Coursework · Django and Requirements Analysis",
+          "summary": "I wrote user stories for five roles, including project managers and developers, and turned task tracking, permissions, and progress reporting needs into scenarios the team could implement.",
+          "url": "https://github.com/wjy-2003/project-management-software",
+          "chapters": [
+            {
+              "title": "The application",
+              "text": "The app supports software teams with project management, task tracking, member permissions, and progress views."
+            },
+            {
+              "title": "My contribution",
+              "text": "I wrote user stories for project managers, team leads, business analysts, portfolio managers, and developers. I turned permission, progress, and traceability needs into scenarios the team could implement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "short": "Research",
+      "english": "RESEARCH",
+      "kind": "research",
+      "description": "I start with a research question, prepare the data, and build an interface that makes the results easier to explore.",
+      "items": [
+        {
+          "title": "NANO · Nanobody Structure Database",
+          "kicker": "Graduation project · Project lead",
+          "summary": "How can an antigen structure help find related records in an existing database? I led development of NANO, which brings attribute filters, sequence search, and structure queries into one web interface.",
+          "metrics": [
+            {
+              "value": "2,163",
+              "label": "Standardized nanobody records"
+            },
+            {
+              "value": "National first prize",
+              "label": "Project award"
+            }
+          ],
+          "image": "/assets/module-4-item-1.png",
+          "alt": "NANO home page",
+          "chapters": [
+            {
+              "title": "System and data",
+              "text": "I built the Django backend and search services and used MySQL to manage standardized records. The home page provides entry points for browsing, filtering, and search.",
+              "photos": [
+                {
+                  "image": "/assets/nano-system-architecture.png",
+                  "alt": "Architecture connecting MySQL, analysis services, and the search interface"
+                }
+              ]
+            },
+            {
+              "title": "Search options",
+              "text": "Users can filter by species, binding affinity, and sequence length. I integrated TM-align into the web search so users can also query related records by structure.",
+              "photos": [
+                {
+                  "image": "/assets/nano-advanced-search.png",
+                  "alt": "Advanced search form"
+                },
+                {
+                  "image": "/assets/nano-antigen-structure-search.png",
+                  "alt": "Structure query interface"
+                }
+              ]
+            },
+            {
+              "title": "Reading the results",
+              "text": "Matching records appear in a table with links to details, 3D views, and the data source.",
+              "photos": [
+                {
+                  "image": "/assets/nano-search-results.png",
+                  "alt": "NANO search results with links to details, 3D views, and data sources"
+                }
+              ]
+            }
+          ],
+          "sourceNote": "Screenshots from my graduation project show the database interface as it appeared at the time."
+        }
+      ]
+    }
+  ]
+}
