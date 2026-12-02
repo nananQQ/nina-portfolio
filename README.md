@@ -2,7 +2,7 @@
 
 **[打开在线作品集 / Visit the portfolio](https://nananqq.github.io/nina-portfolio/)**
 
-齐楠（Nina Qi）的中英文个人作品集。在三维小岛右上角切换中英文，可继续查看当前展区。
+Nina 的中英文作品集。在三维小岛右上角切换中英文，可继续查看当前展区。
 
 ## 本地运行
 

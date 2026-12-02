@@ -1,10 +1,10 @@
 {
   "version": 1,
   "profile": {
-    "name": "Nina Qi",
+    "name": "Nina",
     "title": "Nina’s Wonderland",
     "subtitle": "BUILD · AUTOMATE · EXPLORE",
-    "intro": "Hi, I’m Nina Qi. At i-Search, I build automation for banking and recruitment, taking workflows from requirements and testing through deployment. Outside work, I use Python, AI, and the web to build research tools and games. Look around to see what I built and how I did it.",
+    "intro": "Hi, I’m Nina. At i-Search, I build automation for banking and recruitment, taking workflows from requirements and testing through deployment. Outside work, I use Python, AI, and the web to build research tools and games. Look around to see what I built and how I did it.",
     "links": [
       {
         "label": "GitHub",

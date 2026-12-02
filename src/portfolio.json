@@ -1,10 +1,10 @@
 {
   "version": 1,
   "profile": {
-    "name": "Nina（齐楠）",
+    "name": "Nina",
     "title": "Nina’s Wonderland",
     "subtitle": "BUILD · AUTOMATE · EXPLORE",
-    "intro": "嗨，我是 Nina（齐楠）。在艺赛旗，我把银行运营和招聘流程做成可以上线的自动化，从需求、开发、测试一路跟到交付。工作之外，我也用 Python、AI 和 Web 做研究、做游戏。欢迎来看看这些项目是怎么做出来的。",
+    "intro": "嗨，我是 Nina。在艺赛旗，我把银行运营和招聘流程做成可以上线的自动化，从需求、开发、测试一路跟到交付。工作之外，我也用 Python、AI 和 Web 做研究、做游戏。欢迎来看看这些项目是怎么做出来的。",
     "links": [
       {
         "label": "GitHub",
